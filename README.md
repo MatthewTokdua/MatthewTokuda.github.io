@@ -3,6 +3,7 @@
     <img src="fere_energy.png">
 </head>
 <body>
+    background: #020d18
     <h2 style="color:palegoldenrod">Clean Energy Right Amendment</h2>
     <p style="color:palegoldenrod"> We believe that access to clean and affordable energy should be a basic human right. Therefore ratifying it as an actual amendment that the government has to abide by makes the most sense to us. </p>
     <p style="color:palegoldenrod">The Amendment would clearly state that affordable energy is a natural right that is protected by the government. This Amendment would protect the ability of citizens to have an equal opportunity, as based in the Equality of Opportunity precedent. Getting the Amendment ratified would require 3/4 of states to agree to ratify it. </p>
