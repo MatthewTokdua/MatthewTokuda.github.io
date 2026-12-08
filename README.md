@@ -34,4 +34,3 @@
     <p style="color:lightgoldenrodyellow">We recently presented conceptual ideas that used already existing components that allow for more efficient energy storage.</p>
     <p style="color:lightgoldenrodyellow">This contributes to our PBL because our stance is that clean water and energy should be a natural right. </p>
 </body>
-</html>
