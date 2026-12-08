@@ -29,7 +29,8 @@
     <h3 style="color:palegoldenrod">Literature and ERWC</h3>
     <p style="color:lightgoldenrodyellow">We could make a connection to Chris McCandless and his journey to be completely independent, including being energy efficient.</p>
     <p style="color:lightgoldenrodyellow">This contributes to the PBL because it shows how a system could work on an individual level for a single person. </p>
-    <img src=first.png width=300 height=300> <img src=second.png width=300 height=300>
+    <img src=first.png width=300 height=300> 
+    <img src=second.png width=300 height=300>
     <h3 style="color:palegoldenrod">Nanotech</h3>
     <p style="color:lightgoldenrodyellow">We recently presented conceptual ideas that used already existing components that allow for more efficient energy storage.</p>
     <p style="color:lightgoldenrodyellow">This contributes to our PBL because our stance is that clean water and energy should be a natural right. </p>
